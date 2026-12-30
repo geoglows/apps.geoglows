@@ -50,6 +50,20 @@
           "accent": "orange",
           "path": "/grace-anomalies",
           "repository": "geoglows/webapp-grace-groundwater"
+        },
+        {
+          "name": "Aquifer Analyst",
+          "description": "Explore groundwater levels and water quality by region and aquifer, fill gaps in well records, and map the water table over time.",
+          "tags": [
+            "Groundwater",
+            "Water Levels",
+            "Water Quality",
+            "Wells"
+          ],
+          "icon": "calcite:layer-3d",
+          "accent": "cyan",
+          "path": "/aquiferx",
+          "repository": "geoglows/aquiferx"
         }
       ]
     },
@@ -85,20 +99,6 @@
           "accent": "violet",
           "path": "/previews/rfs-data-store",
           "repository": "geoglows/data-store-app"
-        },
-        {
-          "name": "Aquifer Analyst (Preview)",
-          "description": "Explore groundwater levels and water quality by region and aquifer, fill gaps in well records, and map the water table over time.",
-          "tags": [
-            "Groundwater",
-            "Water Levels",
-            "Water Quality",
-            "Wells"
-          ],
-          "icon": "calcite:layer-3d",
-          "accent": "cyan",
-          "path": "/previews/aquiferx",
-          "repository": "geoglows/aquiferx"
         },
         {
           "name": "Flood Early Warnings for All (Preview)",
